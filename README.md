@@ -1,4 +1,4 @@
-# Terra Wallet
+# Terra Wallet 
 
 [![Electron](https://img.shields.io/badge/Electron-16.0.7-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
