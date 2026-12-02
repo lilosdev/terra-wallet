@@ -4,7 +4,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Node.js](https://img.shields.io/badge/Node.js-LTS-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 
-A standalone Electron desktop client for Terra Station. It runs the Station web app in a desktop window and includes Terra wallet utilities for generating recovery phrases, deriving addresses, encrypting wallet data, and signing transactions.
+Terra Wallet is a desktop wallet for managing Terra accounts and assets. Built with Electron, it connects to Terra Station and supports recovery phrase generation, address derivation, wallet data encryption, and transaction signing.
 
 ## Development
 
