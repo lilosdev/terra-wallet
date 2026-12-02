@@ -1,19 +1,19 @@
-# Station Desktop
+# Terra Wallet
 
-Standalone desktop wallet application for [Station](https://github.com/terra-money/station).
-
-## Prerequisites
-
-- Install Node.js LTS (https://nodejs.org/en/)
-- Run `npm install` in the project directory
+A standalone Electron desktop client for Terra Station. It connects to the Station web app and provides native wallet support for Terra.
 
 ## Development
 
-In the project directory, run `npm run start`
+Requires Node.js LTS.
+
+```bash
+npm install
+npm run start
+```
 
 ## Build
 
-Builds the app for production to the `dist` folder.
-
-- **Mac & Windows:** `npm run build-macwin`
-- **Linux:** `npm run build-linux`
+```bash
+npm run build-macwin  # macOS and Windows
+npm run build-linux   # Linux
+```
