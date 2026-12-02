@@ -1,6 +1,6 @@
 # Terra Wallet
 
-A standalone Electron desktop client for Terra Station. It connects to the Station web app and provides native wallet support for Terra.
+Terra Wallet is a standalone desktop client for Terra Station, built with Electron.
 
 ## Development
 
